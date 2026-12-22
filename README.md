@@ -1,91 +1,187 @@
+ <div align="center">
+
+<img src="Logo/ForgeCore.png" width="100" alt="ForgeCore Logo" />
+
 # ForgeCore
 
-### Think. Build. Execute.
+### THINK. BUILD. EXECUTE.
 
-**An autonomous AI engineering agent built to turn ideas into reality.**
+**An Autonomous AI Engineering Agent.**
 
-ForgeCore is an AI-powered engineering environment designed to go beyond traditional chat-based assistants. It brings intelligent planning, autonomous execution, coding, and problem-solving into a unified desktop experience.
+Turn ideas into working software with intelligent planning, autonomous execution, and flexible AI model integration.
 
-Whether powered by local models or cloud-based AI, ForgeCore aims to give developers greater control over how their AI agents think, build, and execute.
+<br />
 
-[**Download for Windows**](../../releases/latest) · [**Report an Issue**](../../issues) · [**Explore Releases**](../../releases)
+[**Download for Windows**](../../releases/latest) · [**Releases**](../../releases) · [**Report an Issue**](../../issues)
 
----
+<br />
 
-## Overview
+![Platform](https://img.shields.io/badge/Platform-Windows-000000?style=flat-square&logo=windows&logoColor=white)
+![AI](https://img.shields.io/badge/Powered_by-AI-000000?style=flat-square)
+![Models](https://img.shields.io/badge/Local_%26_Cloud_Models-000000?style=flat-square)
+![License](https://img.shields.io/badge/License-See_License-000000?style=flat-square)
 
-AI should do more than suggest code. It should understand the objective, figure out how to accomplish it, and work towards completing it.
-
-ForgeCore is built around that idea.
-
-Instead of treating every request as an isolated prompt, ForgeCore approaches engineering tasks as structured workflows. It can break down objectives, organize execution steps, work with project files, and help move an idea from concept to implementation.
-
-The goal is simple:
-
-**An AI agent that doesn't just tell you what to build. It helps you build it.**
+</div>
 
 ---
 
-## What Makes ForgeCore Different?
+## The Next Step in AI-Assisted Engineering.
 
-### Autonomous Task Execution
+AI shouldn't stop at answering questions.
 
-Give ForgeCore an objective. It can analyze the request, establish an execution approach, and work through the required steps instead of relying entirely on manual prompting.
+It should understand what needs to be done, determine how to accomplish it, and actively work towards the result.
 
-### Intelligent Planning
+**ForgeCore** is an AI-powered desktop engineering agent designed to transform natural-language instructions into structured, executable workflows.
 
-Complex tasks benefit from structure. ForgeCore is designed around task-specific planning, with an evolving task list that reflects execution progress.
+From understanding a task to planning its implementation, generating code, interacting with project files, and progressing through execution — ForgeCore brings the engineering process into one unified environment.
 
-### Local & Cloud Intelligence
+Not just another AI chat interface.
 
-Choose between locally hosted language models and cloud-based AI providers.
+**An agent built to get things done.**
 
-- Local model workflows for greater control and privacy.
-- Cloud model workflows for access to hosted AI capabilities.
-- Flexible model selection based on your requirements.
+---
 
-### Engineering-Focused Workflow
+## Built Around Autonomy.
 
-From understanding a codebase to implementing changes, ForgeCore is designed to support the broader software engineering process.
+<div align="center">
 
-### Developer-Centric Experience
+### FROM IDEA TO IMPLEMENTATION
 
-A desktop-first environment built around focused interaction, project workflows, and AI-assisted engineering.
+<br />
+
+**01 — UNDERSTAND**
+
+<br />
+
+<sub>Analyze the objective, understand requirements, and identify the intended outcome.</sub>
+
+<br />
+
+↓
+
+<br />
+
+**02 — PLAN**
+
+<br />
+
+<sub>Break the task into meaningful, actionable steps.</sub>
+
+<br />
+
+↓
+
+<br />
+
+**03 — EXECUTE**
+
+<br />
+
+<sub>Work through the implementation using available models, tools, and project context.</sub>
+
+<br />
+
+↓
+
+<br />
+
+**04 — VALIDATE**
+
+<br />
+
+<sub>Review the work, identify issues, and improve the result.</sub>
+
+<br />
+
+↓
+
+<br />
+
+**05 — COMPLETE**
+
+<br />
+
+<sub>Track progress and bring the requested task towards completion.</sub>
+
+</div>
 
 ---
 
 ## Core Capabilities
 
-| Capability | Description |
-|---|---|
-| AI Planning | Break complex objectives into actionable steps. |
-| Agentic Execution | Work through tasks using an AI-driven workflow. |
-| Code Generation | Generate and modify project code. |
-| Local AI | Connect to locally hosted language models. |
-| Cloud AI | Work with supported cloud AI providers. |
-| Project Awareness | Work within an existing project context. |
-| Task Tracking | Follow execution progress through a dynamic task list. |
-| Engineering Workflow | Support implementation and testing workflows. |
+### ◈ Autonomous Execution
 
-*Capabilities depend on the configured model, provider, tools, and application version.*
+Give ForgeCore a task and let it approach the objective through an AI-driven execution workflow.
+
+It is designed to move beyond individual responses and work through multi-step engineering tasks.
+
+### ◈ Intelligent Task Planning
+
+Complex tasks require more than a single instruction.
+
+ForgeCore is designed to generate task-specific execution plans and maintain a dynamic task list that reflects the progress of the ongoing work.
+
+### ◈ Local & Cloud AI
+
+Choose how your intelligence is powered.
+
+- **Local Models** — Connect compatible locally hosted language models.
+- **Cloud Models** — Use supported cloud AI providers.
+- **Flexible Configuration** — Select models according to your workflow and requirements.
+
+### ◈ Project-Aware Engineering
+
+Work within existing projects rather than treating every coding request as an isolated interaction.
+
+ForgeCore is designed to support code understanding, implementation, and project-level workflows.
+
+### ◈ Code Generation & Modification
+
+Turn instructions into practical code changes.
+
+Use AI-driven workflows to generate, edit, and improve software implementations.
+
+### ◈ Engineering Workflow
+
+Software development involves more than writing code.
+
+ForgeCore aims to support the broader process, including implementation, testing, reviewing, and iterative improvement.
 
 ---
 
-## Local AI Meets Cloud Intelligence
+## One Agent. Multiple Intelligence Sources.
 
-ForgeCore is designed to give developers a choice in how their AI engineering environment operates.
+ForgeCore is designed around model flexibility rather than dependence on a single AI provider.
 
-**Local Models**
+<div align="center">
 
-Run compatible locally hosted models and keep model inference within your own environment.
+| LOCAL INTELLIGENCE | CLOUD INTELLIGENCE |
+|:---:|:---:|
+| Locally hosted models | Hosted AI models |
+| Greater infrastructure control | Provider-managed inference |
+| Local inference workflows | Cloud-powered capabilities |
+| Hardware-dependent performance | Provider-dependent capabilities |
 
-**Cloud Models**
+</div>
 
-Connect supported cloud AI providers when you need hosted model capabilities.
+Whether you prefer running your own models or connecting to cloud-based intelligence, ForgeCore brings both approaches into a unified engineering environment.
 
-**One Engineering Environment**
+*Availability depends on configured providers, model compatibility, and application version.*
 
-Use the approach that fits your workflow without making your entire development environment dependent on a single model runtime.
+---
+
+## Designed for Developers.
+
+| Feature | Purpose |
+|:---|:---|
+| Intelligent Planning | Organize complex tasks into actionable steps |
+| Agentic Execution | Progress through multi-step objectives |
+| Code Generation | Generate and modify software |
+| Local AI Integration | Connect compatible local models |
+| Cloud AI Integration | Use supported hosted providers |
+| Project Awareness | Work with existing project context |
+| Dynamic Task Tracking | Follow execution progress |
+| Validation Workflows | Support review and testing |
 
 ---
 
@@ -93,111 +189,110 @@ Use the approach that fits your workflow without making your entire development 
 
 ### Windows
 
-1. Visit the [ForgeCore Releases](../../releases/latest) page.
-2. Download the latest Windows installer.
-3. Run the downloaded `ForgeCore-Setup.exe` installer.
-4. Follow the installation instructions.
-5. Launch ForgeCore.
+Getting started with ForgeCore is straightforward.
 
-> The latest release page is the recommended source for official installers and version information.
+1. Open the [Latest Release](../../releases/latest).
+2. Download the Windows installer.
+3. Run `ForgeCore-Setup.exe`.
+4. Complete the installation.
+5. Launch ForgeCore and configure your preferred AI model or provider.
+
+**Important:** Download installers only from the official GitHub Releases page.
 
 ### System Requirements
 
-Requirements may vary depending on the models and providers you use.
-
 | Component | Requirement |
-|---|---|
+|:---|:---|
 | Operating System | Windows 10 / Windows 11 |
-| Internet | Required for cloud providers and online services |
-| Local AI | Depends on the selected model and available hardware |
+| Internet Connection | Required for cloud-based providers |
+| Local Model Hardware | Depends on model size and architecture |
 | Storage | Depends on application and model requirements |
 
 ---
 
-## Philosophy
+## Our Philosophy
 
-ForgeCore is built around three principles.
+<div align="center">
 
-**01 — Intelligence**
+### INTELLIGENCE
 
-An AI agent should understand the objective before attempting to execute it.
+An agent should understand before it acts.
 
-**02 — Autonomy**
+<br />
 
-A capable engineering agent should be able to organize its work and progress through tasks systematically.
+### AUTONOMY
 
-**03 — Control**
+An agent should be capable of organizing and progressing through complex tasks.
 
-Developers should have flexibility over their models, providers, and workflows.
+<br />
 
----
+### CONTROL
 
-## Project Structure
+Developers should have the freedom to choose their models, providers, and workflows.
 
-```text
-ForgeCore/
-│
-├── App/
-│   └── ForgeCore-Setup.exe
-│
-├── Logo/
-│   ├── ForgeCore.ico
-│   └── ForgeCore.png
-│
-└── README.md
-```
-
-*The repository may contain additional application source files and resources depending on the current project structure.*
+</div>
 
 ---
 
-## Roadmap
+## Development Roadmap
 
-ForgeCore is an evolving project. The following areas represent its broader development direction.
+ForgeCore is an evolving project. Our development direction focuses on making autonomous engineering more capable, reliable, and accessible.
 
-- [ ] Expand supported AI model providers.
-- [ ] Improve autonomous task planning and execution.
-- [ ] Enhance project-wide code understanding.
-- [ ] Strengthen code validation and testing workflows.
-- [ ] Improve local model integration.
-- [ ] Expand developer tool integrations.
-- [ ] Refine the desktop experience.
-- [ ] Improve execution reliability and error recovery.
+- [ ] Expanded local and cloud model compatibility.
+- [ ] More advanced autonomous planning.
+- [ ] Improved project-wide code understanding.
+- [ ] Stronger execution and error-recovery workflows.
+- [ ] Enhanced code validation and testing.
+- [ ] Expanded tool and developer integrations.
+- [ ] Improved agent reliability.
+- [ ] Continued desktop experience improvements.
+
+*Roadmap items represent development goals and are subject to change.*
 
 ---
 
 ## Contributing
 
-Contributions, ideas, bug reports, and improvements are welcome.
+ForgeCore is built with the idea that better engineering tools should grow through collaboration.
 
-If you would like to contribute:
+Contributions, suggestions, bug reports, and feature requests are welcome.
 
-1. Fork the repository.
+To contribute:
+
+1. Fork this repository.
 2. Create a feature branch.
 3. Make your changes.
 4. Test your implementation.
-5. Submit a pull request with a clear explanation.
+5. Submit a pull request with a clear description.
 
-For bugs and feature requests, use the [GitHub Issues](../../issues) section.
+For bugs and suggestions, visit [GitHub Issues](../../issues).
 
 ---
 
 ## License
 
-This project is distributed under the license specified in the repository.
+ForgeCore is distributed under the license specified in this repository.
 
-See [LICENSE](LICENSE) for details.
+See the [LICENSE](LICENSE) file for the applicable terms.
 
 ---
 
 <div align="center">
 
-### ForgeCore
+<img src="Logo/ForgeCore.png" width="64" alt="ForgeCore" />
 
-**Think. Build. Execute.**
+# ForgeCore
 
-An autonomous approach to software engineering.
+### THINK. BUILD. EXECUTE.
 
-*Built for developers. Designed for autonomy.*
+**The future of engineering is autonomous.**
+
+<br />
+
+<sub>Built for developers. Designed for autonomy.</sub>
+
+<br /><br />
+
+[GitHub Repository](../../) · [Releases](../../releases) · [Issues](../../issues)
 
 </div>
