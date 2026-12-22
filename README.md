@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="Logo/ForgeCore.png" width="100" alt="ForgeCore Logo" />
+<img src="ForgeCore.png" width="100" alt="ForgeCore Logo" />
 
 # ForgeCore
 
