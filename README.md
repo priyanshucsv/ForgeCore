@@ -1,6 +1,8 @@
  <div align="center">
 
-<img src="ForgeCore.png" width="100" alt="ForgeCore Logo" />
+<img src="ForgeCore.png" width="100%" alt="ForgeCore — Think. Build. Execute." />
+
+<br />
 
 # ForgeCore
 
@@ -51,8 +53,6 @@ Not just another AI chat interface.
 
 **01 — UNDERSTAND**
 
-<br />
-
 <sub>Analyze the objective, understand requirements, and identify the intended outcome.</sub>
 
 <br />
@@ -62,8 +62,6 @@ Not just another AI chat interface.
 <br />
 
 **02 — PLAN**
-
-<br />
 
 <sub>Break the task into meaningful, actionable steps.</sub>
 
@@ -75,8 +73,6 @@ Not just another AI chat interface.
 
 **03 — EXECUTE**
 
-<br />
-
 <sub>Work through the implementation using available models, tools, and project context.</sub>
 
 <br />
@@ -87,8 +83,6 @@ Not just another AI chat interface.
 
 **04 — VALIDATE**
 
-<br />
-
 <sub>Review the work, identify issues, and improve the result.</sub>
 
 <br />
@@ -98,8 +92,6 @@ Not just another AI chat interface.
 <br />
 
 **05 — COMPLETE**
-
-<br />
 
 <sub>Track progress and bring the requested task towards completion.</sub>
 
@@ -197,7 +189,7 @@ Getting started with ForgeCore is straightforward.
 4. Complete the installation.
 5. Launch ForgeCore and configure your preferred AI model or provider.
 
-**Important:** Download installers only from the official GitHub Releases page.
+> **Important:** Download installers only from the official GitHub Releases page.
 
 ### System Requirements
 
@@ -278,8 +270,6 @@ See the [LICENSE](LICENSE) file for the applicable terms.
 ---
 
 <div align="center">
-
-<img src="Logo/ForgeCore.png" width="64" alt="ForgeCore" />
 
 # ForgeCore
 
